@@ -14,3 +14,5 @@ https://github.com/user-attachments/assets/81fc8ad0-899a-4c35-9cf3-4f4177d7ffcf
 肉料理
 https://github.com/user-attachments/assets/3a28488b-8693-44e4-9018-bad731000f70
 
+増殖する
+https://github.com/user-attachments/assets/4b95659d-2701-48a5-9520-6aef069d3ccb
