@@ -16,3 +16,6 @@ https://github.com/user-attachments/assets/3a28488b-8693-44e4-9018-bad731000f70
 
 増殖する
 https://github.com/user-attachments/assets/4b95659d-2701-48a5-9520-6aef069d3ccb
+
+祝うバリア
+https://github.com/user-attachments/assets/d2c42d27-22f0-440b-8ad5-05abc36ace86
