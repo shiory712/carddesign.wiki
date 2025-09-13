@@ -1,1 +1,2 @@
-https://github.com/user-attachments/assets/7c95fbe5-7310-410b-a1a4-07ecedd663b0
+もこぴリベンジ
+https://github.com/user-attachments/assets/976c995f-c328-43ed-800b-6260a2394408
