@@ -28,3 +28,6 @@ https://github.com/user-attachments/assets/cd001d0d-caa6-436f-8e1a-5d32412f697b
 
 ろうそく
 https://github.com/user-attachments/assets/d754c61b-e4af-41af-9b58-acbc768c0b2a
+
+ブルーアイズ
+https://github.com/user-attachments/assets/a2a677ff-ccbb-4930-b92d-c814dad869da
