@@ -22,3 +22,6 @@ https://github.com/user-attachments/assets/d2c42d27-22f0-440b-8ad5-05abc36ace86
 
 バースデーマジシャン
 https://github.com/user-attachments/assets/142b1c65-f907-4236-8628-40046d78c5d5
+
+賀賀賀ガール
+https://github.com/user-attachments/assets/cd001d0d-caa6-436f-8e1a-5d32412f697b
