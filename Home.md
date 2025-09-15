@@ -31,3 +31,6 @@ https://github.com/user-attachments/assets/d754c61b-e4af-41af-9b58-acbc768c0b2a
 
 ブルーアイズ
 https://github.com/user-attachments/assets/a2a677ff-ccbb-4930-b92d-c814dad869da
+
+ケーキソルジャー
+https://github.com/user-attachments/assets/89b2db89-ec42-42d7-a5b8-ad2b8ba95a15
