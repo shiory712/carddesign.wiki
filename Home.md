@@ -18,7 +18,7 @@ https://github.com/user-attachments/assets/3a28488b-8693-44e4-9018-bad731000f70
 https://github.com/user-attachments/assets/4b95659d-2701-48a5-9520-6aef069d3ccb
 
 ダンシングハンギョドン
-https://github.com/user-attachments/assets/3c88f52c-eb53-47eb-b1f7-79cf4f0bf667
+https://github.com/user-attachments/assets/1f38cf9e-a61b-4866-b12a-05bfac4e454f
 
 守護神ハンギョドン
 https://github.com/user-attachments/assets/26642d65-acbd-41f5-b57d-6313b11923c6
