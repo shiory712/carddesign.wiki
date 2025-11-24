@@ -5,3 +5,5 @@
 5 幻影獣グリフォン https://github.com/user-attachments/assets/5344695e-ebf0-4267-904f-5b136213d96f
 6 彷徨う魂の番人（イモータル・キーパー） 
 7 星屑を纏いし精霊（スターダスト・スピリット）https://github.com/user-attachments/assets/f3d8b8f6-18a3-4084-a1a7-32130b8676e8
+次元の扉（ディメンション・ゲート）
+光速のドロー
