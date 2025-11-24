@@ -3,7 +3,12 @@
 3 鋼鉄の守護竜（アイアンドラゴン） https://github.com/user-attachments/assets/ba760c7c-ce47-4abf-b0c4-8ab6df458087
 4 天空を統べる賢者（エアリアル・セージ） https://github.com/user-attachments/assets/a4e1a7ed-4888-43f2-bf28-66a68000d8e9
 5 幻影獣グリフォン https://github.com/user-attachments/assets/5344695e-ebf0-4267-904f-5b136213d96f
-6 彷徨う魂の番人（イモータル・キーパー） 
+6 彷徨う魂の番人（イモータル・キーパー） https://github.com/user-attachments/assets/d50ff2e8-2ce9-47ed-91df-b1decb99b560
 7 星屑を纏いし精霊（スターダスト・スピリット）https://github.com/user-attachments/assets/f3d8b8f6-18a3-4084-a1a7-32130b8676e8
-次元の扉（ディメンション・ゲート）
-光速のドロー
+次元の扉（ディメンション・ゲート） https://github.com/user-attachments/assets/bb402a63-8f2a-4573-b803-35539f791932
+光速のドロー https://github.com/user-attachments/assets/b2a30634-a525-4923-924b-83838bf80018
+魔力集束（マナ・コンセントレーション） 
+魂の取引（ソウル・ディール） 
+破滅のカウンター 
+強制移転の陣 
+未来を断つ鎖 
